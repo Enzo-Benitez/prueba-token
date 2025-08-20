@@ -1,0 +1,36 @@
+body{
+    background-color: rgb(36, 24, 66);
+   
+}
+.house1{
+   background-color: transparent;
+   
+   
+   
+}
+
+.field1{
+    font-size: auto ; width: 1024; height: 670px;
+    background-image: url(https://images.performgroup.com/di/library/group_content_la/e2/b3/tabla-final-mbappe_5e6s7k4tkyv41fyyljq4fuoyv.png?__scale=c:transparent,w:600,h:338,t:3);
+    background-size: cover;
+    box-shadow: 0px 8px 16px 0px rgb(255, 255, 255);
+    
+}
+.clase1{   
+    width: 800px;
+    height: 2px;
+} 
+.mbappe1{
+    float: right;
+    background-image: url(https://sportrenders.com/wp-content/uploads/2024/04/Mbappe-PNG-France-Football-Render-370x389.png);
+    font-size: auto; width:520px; height: 690px;
+    background-size: cover;
+    background-position: 0px 0px;
+    transition: 0.2s;
+    object-fit: cover;
+    
+   
+}
+.mbappe1:hover{
+    transform: scale(1.2);
+}

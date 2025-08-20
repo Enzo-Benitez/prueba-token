@@ -1,0 +1,41 @@
+body{
+    background-image: url(https://img.asmedia.epimg.net/resizer/v2/A5D5HR4XVNHD5EADZQKMYFR6GU.jpg?auth=b7e3f6e9ff59017607c8207be1796b03765b3dee85cc201c38ffa364aa2db2fc&width=1472&height=828&smart=true);
+    background-size: cover;
+}
+.arg{
+    width: 290px;
+    height: 370px;
+    border-style: double;
+    border-color: blue;
+    color: rgb(14, 169, 241);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    position: relative;
+    left: 50px;
+    top: 140px;
+    background-image: url(https://sportrenders.com/wp-content/uploads/2023/11/Leo-Messi-PNG-Argentina-Mundial-Imagen-Transparente-Sport-Renders-370x389.png);
+    box-shadow: 0px 8px 16px 0px rgb(4, 204, 240);
+    transition: 0.2s;
+
+}
+.arg:hover{
+    transform: scale(1.2);
+}
+.por{
+    width: 290px;
+    height: 370px;
+    border-style: double;
+    border-color: rgb(97, 2, 2);
+    color: rgb(255, 0, 0);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    position: relative;
+    right: -400px;
+    top: -238px;
+    background-image: url(https://sportrenders.com/wp-content/uploads/2024/06/Cristiano-Ronaldo-PNG-Portugal-Football-Render--370x389.png);
+    box-shadow: 0px 8px 16px 0px rgb(255, 0, 0);
+    transition: 0.2s;
+
+}
+.por:hover{
+    transform: scale(1.2);
+}
+    

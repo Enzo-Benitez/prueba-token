@@ -1,0 +1,108 @@
+body{
+  background-image: url(https://media1.tenor.com/m/Hm5Hk1U_uVoAAAAd/fifa-world-cup-2026-fifa.gif);
+  background-size: cover;
+
+}
+.video1{
+  margin: auto;
+  box-shadow: 0px 8px 16px 0px rgb(3, 226, 255);
+  width: 560px;
+  height: 310px;
+  
+  
+}
+h1{
+  font-family: cursive;
+  text-align: center;
+  font-weight: 600;
+  font-size: 70px;
+  margin-top: auto;
+}
+.item{
+  position: relative;
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  gap: 180px;
+}
+.opcion1{
+  text-decoration: none;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  font-size: 50px;
+  font-weight: 500;
+}
+.opcion1:hover{
+  transform: scale(1.2) rotate(10deg);
+  background-color: transparent;
+  color: darkorange;
+  border-style: dashed;
+  transition: ease-in-out 0.3s;
+
+}
+.opcion2{
+  text-decoration: none;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  font-size: 50px;
+  font-weight: 500;
+}
+.opcion2:hover{
+  transform: scale(1.2) rotate(-10deg);
+  background-color: transparent;
+  color: darkorange;
+  border-style: dashed;
+  transition: ease-in-out 0.3s;
+}
+.dropdown {
+  position: relative;
+  display: inline-block;
+  
+  
+}
+
+.dropbtn {
+  background-color: transparent;
+  color: blue;
+  padding-top: auto;
+  font-size: 55px;
+  border: none;
+  cursor: pointer;
+  
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: transparent;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px 0px blue;
+  z-index: 1;
+}
+
+.dropdown-content a {
+  color: blue;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+  font-family: cursive;
+}
+
+.dropdown-content a:hover {background-color: transparent;
+  transform: scale(1.2);
+  transition: ease-in-out 0.2s;
+
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+  
+}
+.resolucion {
+  width: 99%;
+  text-align: center;
+}
+
+
+
+ 
+  
+
